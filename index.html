@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Interactive Book</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <ul class="nav-list">
+          <li><a href="#cover">Cover</a></li>
+          <li><a href="#lesson">Lesson</a></li>
+          <li><a href="#quiz">Quiz</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section id="cover">
+      <h2 class="section-title">Cover Page</h2>
+      <img
+        class="img"
+        src="./assets/images/TaskBookCover.jpg"
+        alt="Book Cover"
+      />
+      <a href="#lesson"
+        ><button class="btn" role="button">Start lesson</button></a
+      >
+    </section>
+    <section id="lesson">
+      <h2 class="section-title">Lesson Page</h2>
+      <img
+        class="img"
+        src="./assets/images/TaskBookLesson1.jpg"
+        alt="Lesson Illustration"
+      />
+      <img
+        class="img"
+        src="./assets/images/TaskBookLesson2.jpg"
+        alt="Lesson Illustration"
+      />
+      <audio controls class="audio">
+        <source src="./assets/audio/Task Audio.mp3" type="audio/mp3" />
+      </audio>
+      <a href="#quiz"><button class="btn" role="button">Next</button></a>
+    </section>
+    <section id="quiz">
+      <h2 class="section-title">Quiz Page</h2>
+
+      <div class="quiz-container">
+        <img
+          src="./assets/images/TaskBookQuiz.jpg"
+          alt="Quiz"
+          class="quiz-image"
+        />
+
+        <!-- Q1 hotspots (adjust data-top/data-left %) -->
+        <div
+          class="hotspot"
+          data-question="q1"
+          data-answer="a"
+          data-top="18"
+          data-left="74"
+        ></div>
+        <div
+          class="hotspot"
+          data-question="q1"
+          data-answer="b"
+          data-top="22"
+          data-left="74"
+        ></div>
+        <div
+          class="hotspot"
+          data-question="q1"
+          data-answer="c"
+          data-top="27"
+          data-left="74"
+        ></div>
+
+        <!-- Q2 hotspots -->
+        <div
+          class="hotspot"
+          data-question="q2"
+          data-answer="a"
+          data-top="38"
+          data-left="74"
+        ></div>
+        <div
+          class="hotspot"
+          data-question="q2"
+          data-answer="b"
+          data-top="43"
+          data-left="74"
+        ></div>
+        <div
+          class="hotspot"
+          data-question="q2"
+          data-answer="c"
+          data-top="48"
+          data-left="74"
+        ></div>
+
+        <!-- Q3 hotspots -->
+        <div
+          class="hotspot"
+          data-question="q3"
+          data-answer="a"
+          data-top="64"
+          data-left="74"
+        ></div>
+        <div
+          class="hotspot"
+          data-question="q3"
+          data-answer="b"
+          data-top="69"
+          data-left="74"
+        ></div>
+        <div
+          class="hotspot"
+          data-question="q3"
+          data-answer="c"
+          data-top="74"
+          data-left="74"
+        ></div>
+      </div>
+    </section>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
